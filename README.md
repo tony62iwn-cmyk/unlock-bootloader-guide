@@ -4,7 +4,7 @@ Simple safe guide to unlock bootloader. For Tecno / Infinix / MediaTek phones on
 
 **Not for Redmi / Poco / Xiaomi.** Those need Mi Unlock tool and waiting time. This guide will not work on them.
 
-Made by Tony.
+Made by Tony (Sahil) (Sahil).
 
 ## Warning first
 
