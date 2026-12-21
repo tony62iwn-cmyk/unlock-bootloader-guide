@@ -60,4 +60,3 @@ Relock with modified partitions can brick phone hard. If not sure, do not relock
 
 Tecno Pova 6 Pro and similar Tecno / Infinix MediaTek phones.
 
-Not tested on Redmi, Poco, Xiaomi, Samsung, Realme, Oppo. Those brands have different unlock systems.
