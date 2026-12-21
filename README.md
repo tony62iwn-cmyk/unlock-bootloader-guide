@@ -1,6 +1,8 @@
 # Unlock Bootloader Guide
 
-Simple safe guide to unlock bootloader. For Tecno / Infinix / MediaTek phones, and general Android.
+Simple safe guide to unlock bootloader. For Tecno / Infinix / MediaTek phones only.
+
+**Not for Redmi / Poco / Xiaomi.** Those need Mi Unlock tool and waiting time. This guide will not work on them.
 
 Made by Tony.
 
@@ -56,6 +58,6 @@ Relock with modified partitions can brick phone hard. If not sure, do not relock
 
 ## Tested devices
 
-Tecno Pova 6 Pro, Redmi 12 5G, Redmi 13 5G, Poco M5, Samsung Galaxy A34 5G, and many more.
+Tecno Pova 6 Pro and similar Tecno / Infinix MediaTek phones.
 
-Samsung is different: unlock from Download Mode with volume keys, Knox will trip. Read Samsung guide before trying.
+Not tested on Redmi, Poco, Xiaomi, Samsung, Realme, Oppo. Those brands have different unlock systems.
